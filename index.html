@@ -176,7 +176,7 @@
     .profile-box ul { padding-left: 18px; }
     .profile-box li { font-size: 0.9rem; color: #d7e5da; margin-bottom: 10px; }
 
-    /* The Untolds — Companion Book Shelf & Reader */
+    /* The Untolds — Companion Story Shelf & Reader */
     .untolds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
     .untold-book-card {
       text-align: left; width: 100%; background: linear-gradient(180deg, #15261a 0%, #0e1a12 100%);
@@ -264,7 +264,7 @@
             <h1 class="hero-title">THE INVISIBLE CRIME.<br /><span>DECRYPTED.</span></h1>
             <p class="hero-subtitle">
               Modern techno-crime thrillers where digital forensics, hidden ledgers, and human instincts collide.
-              Explore the trilogy, open the MPFORCE dossiers, and read the companion books in The Untolds.
+              Explore the trilogy, open the MPFORCE dossiers, and read the untold stories behind the series.
             </p>
             <div class="cta-row">
               <a href="#trilogy" class="btn btn-primary">VIEW THE TRILOGY</a>
@@ -291,7 +291,7 @@
         <div class="section-head">
           <div class="card-tag">// ARCHIVE // THE TRILOGY</div>
           <h2>Published &amp; Upcoming Files</h2>
-          <p>Place <code>zero-trust-cover.jpg</code>, <code>testnet-cover.jpg</code>, and <code>waves-cover.jpg</code> next to <code>index.html</code>.</p>
+          <p>Three interconnected techno-thrillers following Adam Sands, Mona Cornell, and Kris Barrow.</p>
         </div>
         <div class="trilogy-grid">
           <article class="book-card">
@@ -372,11 +372,11 @@
     <section id="untolds">
       <div class="container">
         <div class="section-head">
-          <div class="card-tag">// UNTOLD BOOKS // COMPANION VOLUMES</div>
+          <div class="card-tag">// UNTOLD STORIES // COMPANION DISPATCHES</div>
           <h2>The Untolds</h2>
           <p>
-            Stories are loaded from <code>./untolds.json</code> in the same folder as <code>index.html</code>.
-            For local <code>file:///</code> testing without a web server, run a local server (e.g. VS Code Live Server or Netlify).
+            <em>The Untolds</em> are the unspoken episodes only glimpsed in brief lines across the novels.
+            Here, Arlo Thorne regularly feeds readers with the lives of these characters.
           </p>
           <div class="status-note" id="untoldsStatus" role="status" aria-live="polite"></div>
         </div>
@@ -384,52 +384,52 @@
         <div class="untolds-grid">
           <button type="button" class="untold-book-card" data-story-id="afghan-shadow" aria-expanded="false" aria-controls="storyViewer">
             <div class="untold-cover-wrap">
-              <img src="untold-afghan-shadow.jpg" alt="Afghan Shadow – Phantom of Qatar book cover" class="untold-cover-img" data-untold-fallback="fb-afghan" />
+              <img src="untold-afghan-shadow.jpg" alt="Afghan Shadow – Phantom of Qatar cover" class="untold-cover-img" data-untold-fallback="fb-afghan" />
               <div class="untold-cover-fallback" id="fb-afghan">
-                <div class="untold-spine-tag">UNTOLD VOLUME 01</div>
+                <div class="untold-spine-tag">UNTOLD STORY 01</div>
                 <div class="untold-fallback-title">Afghan Shadow<br />Phantom of Qatar</div>
                 <div class="untold-fallback-file">untold-afghan-shadow.jpg</div>
               </div>
             </div>
             <div class="untold-book-body">
-              <div class="untold-label">BOOK 01 // AFGHANISTAN</div>
+              <div class="untold-label">STORY 01 // AFGHANISTAN</div>
               <h3>Afghan Shadow – Phantom of Qatar</h3>
               <p>Recurring Qatar-bound payouts, scrubbed logs, Sharim’s convoy trail, and Colonel Ronald.</p>
-              <div class="untold-book-footer"><span>EN EDITION</span><span>OPEN BOOK &rarr;</span></div>
+              <div class="untold-book-footer"><span>EN EDITION</span><span>OPEN STORY &rarr;</span></div>
             </div>
           </button>
 
           <button type="button" class="untold-book-card" data-story-id="silicon-valley-rumble" aria-expanded="false" aria-controls="storyViewer">
             <div class="untold-cover-wrap">
-              <img src="untold-silicon-valley-rumble.jpg" alt="Silicon Valley Rumble book cover" class="untold-cover-img" data-untold-fallback="fb-sv" />
+              <img src="untold-silicon-valley-rumble.jpg" alt="Silicon Valley Rumble cover" class="untold-cover-img" data-untold-fallback="fb-sv" />
               <div class="untold-cover-fallback" id="fb-sv">
-                <div class="untold-spine-tag">UNTOLD VOLUME 02</div>
+                <div class="untold-spine-tag">UNTOLD STORY 02</div>
                 <div class="untold-fallback-title">Silicon Valley<br />Rumble</div>
                 <div class="untold-fallback-file">untold-silicon-valley-rumble.jpg</div>
               </div>
             </div>
             <div class="untold-book-body">
-              <div class="untold-label">BOOK 02 // SAN FRANCISCO</div>
+              <div class="untold-label">STORY 02 // SAN FRANCISCO</div>
               <h3>Silicon Valley Rumble</h3>
               <p>Mona Cornell, Tim Thompson, a failed IPO, offshore drains, and a midnight garage reckoning.</p>
-              <div class="untold-book-footer"><span>EN + MK</span><span>OPEN BOOK &rarr;</span></div>
+              <div class="untold-book-footer"><span>EN + MK</span><span>OPEN STORY &rarr;</span></div>
             </div>
           </button>
 
           <button type="button" class="untold-book-card" data-story-id="phoenix-rise" aria-expanded="false" aria-controls="storyViewer">
             <div class="untold-cover-wrap">
-              <img src="untold-phoenix-rise.jpg" alt="The Phenix Rise book cover" class="untold-cover-img" data-untold-fallback="fb-phoenix" />
+              <img src="untold-phoenix-rise.jpg" alt="The Phenix Rise cover" class="untold-cover-img" data-untold-fallback="fb-phoenix" />
               <div class="untold-cover-fallback" id="fb-phoenix">
-                <div class="untold-spine-tag">UNTOLD VOLUME 03</div>
+                <div class="untold-spine-tag">UNTOLD STORY 03</div>
                 <div class="untold-fallback-title">The Phenix<br />Rise</div>
                 <div class="untold-fallback-file">untold-phoenix-rise.jpg</div>
               </div>
             </div>
             <div class="untold-book-body">
-              <div class="untold-label">BOOK 03 // CHICAGO</div>
+              <div class="untold-label">STORY 03 // CHICAGO</div>
               <h3>The Phenix Rise</h3>
               <p>Kris Barrow’s descent after Afghanistan, Adam’s staged VIP lifeline, Arthur Collins, and the warehouse ambush.</p>
-              <div class="untold-book-footer"><span>EN + MK</span><span>OPEN BOOK &rarr;</span></div>
+              <div class="untold-book-footer"><span>EN + MK</span><span>OPEN STORY &rarr;</span></div>
             </div>
           </button>
         </div>
@@ -440,7 +440,7 @@
             <div class="viewer-actions">
               <button type="button" class="lang-btn active" id="langEnBtn" data-lang="en">EN</button>
               <button type="button" class="lang-btn" id="langMkBtn" data-lang="mk">MK</button>
-              <button type="button" class="close-btn" id="closeStoryBtn">[CLOSE BOOK X]</button>
+              <button type="button" class="close-btn" id="closeStoryBtn">[CLOSE STORY X]</button>
             </div>
           </div>
           <div class="book-reader-layout">
@@ -546,7 +546,7 @@
       } catch (err) {
         untoldsLoaded = false;
         if (statusEl) {
-          statusEl.textContent = 'Could not load ./untolds.json (if opening via file://, run a local server or deploy to Netlify/GitHub).';
+          statusEl.textContent = 'Stories are temporarily unavailable in this browser view.';
           statusEl.classList.add('visible');
         }
       }
@@ -562,10 +562,10 @@
 
       if (!entry) {
         titleEl.textContent = 'UNTOLD // UNAVAILABLE';
-        metaEl.textContent = 'Source: ./untolds.json';
+        metaEl.textContent = '';
         coverImg.classList.add('is-missing');
         coverCaption.textContent = '';
-        bodyEl.innerHTML = '<p>Story data is not loaded yet. Make sure <code>untolds.json</code> is next to <code>index.html</code> and served over HTTP/HTTPS.</p>';
+        bodyEl.innerHTML = '<p>Story data could not be loaded.</p>';
         return;
       }
 
@@ -586,10 +586,10 @@
         coverImg.src = entry.cover;
         coverImg.alt = data.title;
         coverImg.onerror = () => coverImg.classList.add('is-missing');
-        coverCaption.textContent = `Cover file: ${entry.cover}`;
+        coverCaption.textContent = activeStoryLang === 'mk' ? 'Недораскажана приказна' : 'Untold Story';
       } else {
         coverImg.classList.add('is-missing');
-        coverCaption.textContent = 'Untold Companion Volume';
+        coverCaption.textContent = '';
       }
 
       bodyEl.innerHTML = (data.sections || [])
