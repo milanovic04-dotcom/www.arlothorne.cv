@@ -1,0 +1,522 @@
+{
+  "afghan-shadow": {
+    "cover": "untold-afghan-shadow.jpg",
+    "en": {
+      "title": "UNTOLD // AFGHANISTAN: AFGAN SHADOW — PHANTOM OF QATAR",
+      "meta": "Characters: Adam (Adam Sands) & Mona (Mona Cornell) | Source: www.arlothorne.cv",
+      "sections": [
+        {
+          "heading": "1. The Anomaly in the System",
+          "paragraphs": [
+            "It was 02:14 AM inside the stuffy data-processing office, where the hum of the cooling fans and the air conditioner blended into the monotonous rhythm of the servers. Dust drifting through the cracks of the metal window frame hovered in the bluish glow of the four monitors in front of Mona. The air smelled of overheated plastic and stale coffee. Her eyes were bloodshot from long hours of analysis, yet her mind—the very same mind that had outsmarted high schoolers at a chess tournament back in seventh grade—refused to shut down.",
+            "One name simply wouldn't leave her head, sticking out sharply from the usual frame of classic Afghan names.",
+            "In a sea of everyday transactions—Ahmad Shah, Mohammad Rahim, Ghulam Nabi, Abdul Karim, Farid Khan, Zabihullah Omar, Nasim Ahmad, Bashir Haq—many names repeated with varying, often chaotic sums: from small $1,000 payouts for logistics, water, and fuel, all the way up to $2 or $3 million for infrastructure contracts and convoy security. But one name broke the pattern completely. Its frequency and structure were far too clean for local chaos: Asan Hapur.",
+            "Her algorithms pushed it to the top with every anomaly scan. Every second Thursday, inside the exact same time window, everything cleared flawlessly—no bounced payment orders, no technical glitches. She checked the name multiple times across international databases of arms dealers and intermediaries—Turkey, Saudi Arabia, Syria, even Turkmenistan. Not a single match. No fingerprint, no old passport, no flagged transport, not even a phone number tied to a local network. Yet the money flowed regularly, with almost surgical precision.",
+            "And most interestingly of all, every single payout ended up at the same destination: a private bank in Qatar.",
+            "Mona clenched her jaw, quickly copied a set of account numbers, dates, order codes, and names onto a local encrypted drive, printed them into a thin unmarked folder, and headed to Colonel Smith, her superior in data processing."
+          ]
+        },
+        {
+          "heading": "2. The First Conversation with Colonel Smith",
+          "paragraphs": [
+            "She knocked twice on the heavy door and stepped inside without waiting for a long pause. Smith’s office was colder than hers, lined with large tactical maps on the walls and a metal desk that rarely held paper—just a black coffee mug and a neatly stacked binder.",
+            "“Colonel, we have an anomaly in the disbursement feeds,” Mona said, placing the folder on his desk.",
+            "Smith looked up over his glasses, adjusted his collar, and slowly opened the folder.",
+            "“What is it, Cornell? If it’s another local subcontractor inflating his diesel invoices, leave it with logistics to sort out. We don’t have time for petty accounting tonight.”",
+            "“It’s not, sir. Look at the name on page two. Asan Hapur. He doesn’t match any local clan or any regional arms dealer. I ran the databases for Turkey, Saudi Arabia, Syria, and Turkmenistan. Zero matches.”",
+            "“Maybe he’s a new middleman,” Smith replied calmly, without lifting his eyes from the numbers.",
+            "“New middlemen leave chaos behind them, sir. Wrong codes, delays, switched accounts, panicked calls. This is too clean. Same amounts, same date pattern, and every single payout routes to the exact same bank account in Qatar.”",
+            "Smith stayed silent for a few seconds, flipping through the sheets. His face remained stone, though his eyes lingered a fraction longer on the account numbers—just long enough for Mona to notice his breathing grow slightly shallower.",
+            "“You did good work, Mona,” he said, closing the folder and sliding it toward himself. “This sits outside our standard protocol. Leave the copies here. I’ll initiate an internal review and forward it directly to finance.”",
+            "“Should I monitor the feed in real time? In case another transaction hits—”",
+            "“No,” Smith cut her off, his tone a shade harder this time. “Go back to your regular reporting. We’ll take it from here. And Mona—there’s no need to spread this around the office until we know what we’re looking at. Understood?”",
+            "“Understood, sir.”"
+          ]
+        },
+        {
+          "heading": "3. The Erased Logs and Adam’s Warning",
+          "paragraphs": [
+            "After a short while, the name Asan Hapur simply vanished from the system. As if it had never existed.",
+            "That immediately raised Mona’s suspicion. She went hunting through the old logs, database backups, and archive tables, but every trace had been scrubbed or overwritten with generic codes. It wasn’t merely archived—it had been wiped to the root. That very evening, she met with Adam in the empty mess hall beside the hangar and told him everything.",
+            "Adam listened carefully, his face cool and unreadable as he swirled lukewarm coffee-water in a plastic cup.",
+            "“Maybe it really is a coincidence, Mona,” he said quietly, glancing toward the door to make sure no one was approaching. “Or they folded it into a classified op above our clearance.”",
+            "“No, Adam. When someone scrubs logs like that, they aren’t protecting an operation. Operations just get locked behind higher clearance. This was overwritten. Someone doesn’t want anyone knowing it ever existed.”",
+            "“And Smith?”",
+            "“Said there’d be an investigation. Said he’d let me know. He hasn’t called once.”",
+            "Adam set the cup down, locked eyes with her, and dropped his voice nearly to a whisper.",
+            "“Listen to me closely. Don’t share a single word about this with anyone else. Not with your colleagues, not with Smith, not over official channels. Close the window and act like nothing happened. If it really is something dirty, the first people they come looking for are the ones asking questions.”"
+          ]
+        },
+        {
+          "heading": "4. New Name, Same Trail: Hassan Hassan",
+          "paragraphs": [
+            "A few weeks later, just when the tension seemed to have faded, an alert flashed across Mona’s monitor again. A new strange name. This time even more clumsily invented: Hassan Hassan. And once again—the exact same amounts, the exact same intervals, the exact same trajectory toward Qatar.",
+            "She didn’t wait. She signaled Adam immediately, and they met outside behind the concrete blast barriers near the depot, where the generators roared loud enough to drown out every word, well away from base microphones and cameras.",
+            "“It’s back, Adam,” she said, showing him a brief excerpt on her tablet. “New name—Hassan Hassan. Same sums, same bank in Qatar. Even the payout timestamp hits to the exact minute.”",
+            "“Are these guys kidding?” Adam asked, his jaw tightening.",
+            "“They aren’t kidding. They just think nobody’s watching. Smith never opened any investigation. Someone simply swapped the front and restarted the machine.”",
+            "This time, there wasn’t a trace of “coincidence” left in Adam’s voice.",
+            "“Damn it…” he muttered. “I was wrong to think it was a glitch. This goes higher than we thought.”",
+            "“What’s the play?”",
+            "“Run comms tracking and isolate the name Hassan Hassan. I want to know who’s approving those orders, from which terminal, and at what time. But Mona—nothing over the military network. Not a single packet.”",
+            "“Got it,” she answered with that familiar, cold glint in her eyes. “I’ll write my own code. Outside every channel they own. They won’t even know I’m there.”"
+          ]
+        },
+        {
+          "heading": "5. Three Colonels on the Watchlist",
+          "paragraphs": [
+            "Before making a move in the field, Adam decided to test the official waters one last time. He went to Colonel Smith and reported the new payouts to Hassan Hassan—carefully avoiding any mention of Asan Hapur or his conversation with Mona.",
+            "“Sir, I came across recurring disbursements to a certain Hassan Hassan,” Adam said, watching every muscle in Smith’s face. “Amounts that sit outside the usual local budget and look… a little too neat.”",
+            "Smith glanced over the figures, let out a heavy sigh, and spoke in the tone of a man eager to bury an uncomfortable subject.",
+            "“Adam, sometimes things look strange from down below, but they make sense at the top. These accounts are tied to field intelligence—known only to Mitcham, Ronald, and Percy, colonels running separate platoons. They’re used to pay local informants. There’s no need to dig any further; everything falls under operational coordination.”",
+            "“Through a bank in Qatar? For local informants out in the desert?”",
+            "“Field politics is a sensitive business,” Smith snapped. “Leave it with me and stay out of matters above your rank.”",
+            "Smith clearly wanted to bury the inquiry right there and sweep it under the rug. But Adam didn’t buy a single word. He’d spent too long in the field not to recognize when someone was selling him smoke. He was convinced this money had nothing to do with informants—and even less to do with domestic, legal, or official sources.",
+            "The moment he stepped out of the office, Adam put all three of them on his own private watchlist: Colonel Mitcham, Colonel Ronald, and Colonel Percy."
+          ]
+        },
+        {
+          "heading": "6. Field Trails and Putting Pressure on Sharim",
+          "paragraphs": [
+            "Over the following days, Mona built a parallel, invisible algorithm that bypassed military oversight entirely. As the pieces started fitting together—mismatched server login timestamps, hidden routing paths, and altered cipher keys—her suspicion hardened into certainty: a senior military officer was behind the accounts. She passed her findings to Adam, along with a list of local criminal crews trafficking simultaneously in drugs, weapons, and prostitution.",
+            "Adam launched an undercover investigation that stretched across several weeks. Outside the wire, far from bureaucracy and official sign-offs, the rules were different. At night he tailed their convoys with headlights killed, recorded dead-drop meetings in dark courtyards, and picked off low-level couriers one by one. Through a string of brutal field interrogations, he worked his way up the chain—from the drivers to the men guarding the warehouses.",
+            "Every road led to a single name: Sharim—a local fixer and criminal who controlled the routes along the outskirts.",
+            "One night, after two days of surveillance, Adam intercepted him inside an abandoned garage. In under ten seconds, he dropped Sharim’s two bodyguards and pinned Sharim against the cold concrete wall.",
+            "“Who’s paying you, Sharim?” Adam asked quietly, a blade barely kissing the skin of his throat. “I don’t care about the drugs. I want to know where the people you’re moving are.”",
+            "“I don’t know what you’re talking about, American!” Sharim gasped, his eyes darting left and right for an exit that didn’t exist.",
+            "Adam drove a shoulder into his chest, knocking the wind out of him, and planted a boot on his knee.",
+            "“Last time I checked, your truck carried four times more cash than your whole district is worth. Now tell me—how do you clear every checkpoint without a single stop? Who opens the road for you?”",
+            "Sharim started trembling. Once he realized the man standing in front of him had no intention of handing him over to local police or playing by military rules, his resistance cracked.",
+            "“Okay! Okay, listen to me! I’m not the brains—I’m just the transporter! I get intel… guaranteed intel, before every single run!”",
+            "“From who?”",
+            "“I don’t know his face—he never comes alone! He calls on a burner phone that gets tossed right after. But everything he says is dead accurate. Where to take the girls, the exact hour there are no checkpoints on the road, which back alley to cut through, and what vehicle to drive—sometimes a civilian pickup, sometimes even a truck made to look like a logistics transport!”",
+            "“So someone inside the base is protecting you,” Adam said, feeling his stomach knot with rage.",
+            "“Some invisible shadow, my friend… I don’t know who he is, but everyone in the city knows that as long as you’re working for him, no checkpoint stops you. They’re even afraid of his name, and nobody even knows it!”"
+          ]
+        },
+        {
+          "heading": "7. The Girls and the Confirmation",
+          "paragraphs": [
+            "Armed with what he’d pulled out of Sharim, Adam hit a rundown two-story building on the outskirts that very night. No backup, no reinforcement—just a suppressed pistol and cold determination. He neutralized the two guards outside the door and broke the heavy iron lock on the basement.",
+            "Inside waited a sight he would never forget: several locked-up, terrified young girls huddled in the corner on filthy mattresses, kept under lock and key and forced into prostitution. The room reeked of damp concrete, fear, and cheap tobacco. The youngest of them stared up at him with hollow, exhausted eyes, unsure whether this new man with a gun was salvation or just another tormenter.",
+            "Adam lowered his weapon and handed her his jacket. Moments later he called a trusted local contact to safely extract the girls away from the network, and from the terrified local commander guarding the site he pulled the final confirmation: every order and every payout came straight from an American military officer.",
+            "The investigation narrowed down to a brutal handful of days and a race against the clock for irrefutable proof."
+          ]
+        },
+        {
+          "heading": "8. Qatar and the Confrontation",
+          "paragraphs": [
+            "While Adam closed the loops on the ground and tracked the travel records of the three colonels on his watchlist, he noticed that Colonel Ronald had recently logged an unusual “logistics” trip to Doha. At the exact same time, Mona began the hardest part of the entire operation—breaching the hardened servers of the private bank in Qatar.",
+            "Her first attempt ended in a red screen and an instant connection drop. The bank’s architecture was nothing like a standard military network—it ran multi-layer authentication, rotating keys, and an aggressive intrusion-detection system.",
+            "“Damn it…” she muttered, rubbing her temples as her fingers flew back across the keyboard.",
+            "She changed her angle. Instead of a direct push, she wrote a temporary script to spoof an internal audit server and went in again. She cleared the first firewall. She cleared the second. But just as she reached the security-camera archive, the alarm kicked her back out—her spoofed IP route had been flagged in under four seconds.",
+            "Her breathing quickened. Then she mapped the layout in her head—cold, mathematical, just like predicting an opponent’s moves across a chessboard. She bounced her traffic through three independent proxy nodes, throttled the data stream so it wouldn’t trip the tripwires, and manually rewrote the final handshake.",
+            "The third attempt stretched through an endless ninety seconds.",
+            "The screen blinked. The cursor froze. And then—Access Granted.",
+            "With trembling fingers but a cold smile on her face, Mona pulled every record and transaction tied to Asan Hapur and Hassan Hassan—and as the final, undeniable proof, she extracted several crystal-clear stills straight from the bank’s security servers.",
+            "In them, with no mask and no shadow left to hide behind, was Colonel Ronald—personally withdrawing the cash.",
+            "The confrontation took place behind closed doors inside the colonel’s quiet office. Adam tossed the photographs across his desk.",
+            "Ronald barely glanced down before letting out a short, mocking breath.",
+            "“Those pictures are fakes,” he said coldly. “I’m not confessing to anything. And you have no right to accuse me, boy.”",
+            "“I have the right for every single one of those girls in that basement, Ronald,” Adam said, his voice dead calm. “And for every lie you buried under ‘field informants.’”",
+            "Ronald only smiled—thin and icy.",
+            "“You won’t walk out of here a winner. Nobody is going to believe you.”",
+            "Adam didn’t answer with words. He shut the window, turned the lock on the door, and crossed the desk. In those few minutes, all the accumulated filth—the locked-up girls, the lies, the scrubbed logs—exploded. The colonel refused to confess, and Adam beat him until he could barely stay on his feet."
+          ]
+        },
+        {
+          "heading": "9. A Medal, Silence, and Desertion",
+          "paragraphs": [
+            "Then came the machine.",
+            "Through a long internal investigation and a series of closed-door hearings, the system did what it does best when protecting its own. The files on Asan Hapur and Hassan Hassan were sealed as classified state secrets. Adam was awarded a medal, the case was quietly buried under national security, and Ronald was retired with full honors.",
+            "That was the final straw.",
+            "Adam literally deserted—leaving the uniform, the medal, and the system behind, and walked away. The military didn’t put up a fight. No warrant, no public trial. Better to let him vanish into the shadows than risk the story of the “Phantom of Qatar” ever getting out.",
+            "A few months later, Mona’s tour in Afghanistan came to an end as well. She returned to America with a clear head and one ironclad decision—never again the Army. She carried her talent and sharp mind into a completely different arena: as a freelancer, she started working in the online gaming and film industry in San Francisco, building a new life far from uniforms, sealed folders, and the lies at the top."
+          ]
+        }
+      ]
+    }
+  },
+  "silicon-valley-rumble": {
+    "cover": "untold-silicon-valley-rumble.jpg",
+    "en": {
+      "title": "UNTOLD // SAN FRANCISCO: SILICON VALLEY RUMBLE",
+      "meta": "Characters: Mona (Mona Cornell) & Tim Thompson | Source: www.arlothorne.cv",
+      "sections": [
+        {
+          "heading": "1. A New Life and the Interview Call",
+          "paragraphs": [
+            "After leaving the uniforms and sealed military folders behind, Mona returned to America with one ironclad decision—never again the Army. She settled into her small apartment in San Francisco—four monitors, the scent of strong black coffee, and a silence no one interrupted. She wanted no bosses, no ranks, and no questions.",
+            "That was exactly why platforms like Upwork were her ideal hunting ground. One spring evening, she spotted a listing from a small, hungry team of young online gamers and startup enthusiasts. They needed someone to stabilize their core code, network synchronization, and server architecture for an ambitious game in development. Mona applied, and just two days later they called her in for an online interview that quickly turned into an in-person meeting with the two leads behind the project."
+          ]
+        },
+        {
+          "heading": "2. The Interview and the “Small, Obedient Girl”",
+          "paragraphs": [
+            "On screen, and inside the small conference room where the meeting took place, everyone looked at her with visible skepticism. Mona appeared small, quiet, and unobtrusive—with a gaze that didn’t demand attention and a calm tone that left the impression of a small, obedient girl who genuinely cared only about code and nothing else.",
+            "Right from the start, one of the founders—an arrogant young hotshot with a pushy, overconfident attitude, an expensive T-shirt under his blazer, and the smirk of someone who thought he already knew everything—immediately rubbed her the wrong way. Mona had him figured out in the first five minutes, but at that moment her priority was landing the contract. She wanted clean work and steady pay, so she let him talk.",
+            "“So, you say you’ve worked on complex server systems,” the arrogant co-founder said, leaning back with a mocking tone. “This isn’t a school project, sweetheart. We’ve got tight deadlines, bugs that crash under load, and an architecture that has to hold tens of thousands of players. We don’t need someone who just reads documentation.”",
+            "The second founder nodded, chiming in:",
+            "“Yeah, honestly, we’re a little skeptical about how well you hold up when things get intense two days before a test build.”",
+            "Mona looked at both of them calmly, without blinking, and shut them down—checkmate—in just two sentences:",
+            "“The first bug crashing your server isn’t in the game code; it’s in the poorly synchronized database replication left behind by your previous team, and I already know which route is choking your throughput. If you want it fixed in forty-eight hours instead of wasting three weeks, sign the contract—if not, I’ll find another project.”",
+            "A brief, uncomfortable silence fell over the room. The arrogant young co-founder blinked, looked her over from head to toe one more time, and then laughed with sudden satisfaction:",
+            "“Alright… alright, I like the directness. We’ll send the contract over right away.”",
+            "By the end of the meeting, that very same arrogant founder was thrilled to have her on the team—convinced they’d found a “golden goose” who would grind for them without creating drama."
+          ]
+        },
+        {
+          "heading": "3. Tim Thompson — The Man Behind the Monsters",
+          "paragraphs": [
+            "One late evening, as the main programmers were already clearing off the floor, Mona headed down to the visual-effects studio on the lower level to check why a lighting file was dragging down the network. The door stood half-open, and inside lived a world completely different from hers.",
+            "It was surrounded by walls of glowing LED lights and thousands of tiny motion-capture cameras mounted in a perfect ring, bringing the creatures to life inside their new digital habitat. At the center of the massive monitor stood the 3D creations of Tim Thompson—the special-effects expert who built every monster, wizard, and dragon. Even as raw models without full textures, they looked alive.",
+            "Mona stopped behind him and unconsciously held her breath.",
+            "Their faces carried something code rarely managed to produce: pain, rage, and a strange, wild joy at finally being brought to life—even inside an “unreal” computer world. And really, how unreal was that world anymore, in an era when people spent more hours inside the so-called fake “virtual” world than in the real one?",
+            "“Tim…” Mona said softly, her eyes locked on the screen. “This is… incredible. Even as wireframes, they have a soul.”",
+            "Tim spun around with that wide, boyish grin of his and instantly straightened up, as if he’d been waiting all day just for that moment.",
+            "“Wait until you see the eye shading on the old wizard,” he said, immediately pulling up a chair beside her, adjusting the monitor angle, and handing her a mug of fresh coffee he’d just brewed. “Want me to rotate it under a different light? Or play the scene where the dragon sees the sun for the first time?”",
+            "He hovered around her like a bee around the loveliest flower—attentive, overjoyed, and almost disarming in his sincerity.",
+            "“I can see the anger in his jaw,” Mona continued, unable to hide a faint smile. “And a kind of sadness too. Like he knows he won’t get to stay here forever.”",
+            "“Well…” Tim laughed quietly, looking straight into her eyes instead of at the screen. “Maybe we’re all a little like them. We just want someone to see us for who we really are.”",
+            "The gentle flirting hung in the air, warm and unguarded. For a brief second Mona held his gaze, then slowly lowered her hand to the coffee mug and took her familiar, polite step back.",
+            "“You’re amazing, Tim,” she said softly, yet with a firm boundary in her voice. “Truly. That’s exactly why I don’t want to lie to you or promise something I can’t give. It’s not you—it’s me. I’m just not built for those things.”",
+            "Simply put, she was afraid to fall in love. To her, love meant pain. In her mind, the math was simple and brutal: in love, sooner or later, someone hurts someone. And she had already seen too many things break to risk another.",
+            "Tim sighed, but there was no anger in him.",
+            "“It’s okay, Mona. I won’t push you. Just… don’t forbid me from making you coffee and showing you the dragons.”",
+            "“That’s fair,” she replied quietly."
+          ]
+        },
+        {
+          "heading": "4. Expensive Cars, Shady Accounts, and the Talk with Tim",
+          "paragraphs": [
+            "Over time, the promising company grew to a team of 60 engineers, designers, and animators, fueled by glossy pitch decks and massive promises. Yet a serious unease began to wake inside Mona. Something didn’t add up. The founders and part of the inner circle were already driving expensive new cars, wearing luxury brands that didn’t match a pre-launch startup, and constantly showing off the latest gadgets—even though the game still hadn’t launched and wasn’t generating a single dollar of revenue.",
+            "Mona didn’t like the look of it at all. Her old habit of looking beneath the surface kicked back in: quietly and methodically, she began gathering financial records, access logs, invoices, and bank statements. When she connected the numbers, she saw that instead of going into infrastructure and development, chunks of money were bleeding out to a string of shady accounts and shell intermediaries.",
+            "One late evening, as rain hammered against the studio windows, Mona pulled Tim aside and told him what she had found. Tim didn’t doubt the project—he thought they were on the right track—yet he still trusted Mona.",
+            "“Tim, sit down for a minute,” Mona said, turning her laptop so he could see the spreadsheets and bank records. “I don’t like how this looks from the inside. The game hasn’t even shipped, and upstairs they’re driving brand-new cars and cycling through designer gear like we’re already a profitable corporation.”",
+            "Tim rubbed his hands together, flashed a slightly carefree smile, and looked at her:",
+            "“Hey, you know how it is in the Valley, Mona. A little luxury, a little marketing, confidence before launch. I think we’re on a good path—the dragons look insane, the servers are holding, the team’s full of energy. Why do you think there’s a problem?”",
+            "“Because the money isn’t going where they say it’s going,” she answered seriously, pointing to specific outflows. “Look at these three transactions from last month. The exact same day they told us we had to delay part of the server upgrade, a six-figure sum went to an account registered to a consulting firm with zero employees and no real contract. And here’s another one—routed through two overseas intermediary accounts right after the development tranche landed.”",
+            "Tim grew quiet. His smile slowly faded as his eyes tracked the numbers.",
+            "“Wait… that really does look weird. But maybe accounting has some explanation we’re not seeing? Some legal structure to protect the IP?”",
+            "“Maybe,” Mona said calmly, with a sharp edge underneath. “But when people without a finished product spend like they’ve already made it, and cash disappears into side accounts, it’s rarely good news. I’m not trying to scare you, Tim—I just want you to know what I’m seeing.”",
+            "Tim sighed, looked her straight in the eye, and spoke without hesitation:",
+            "“I don’t see what you’re seeing, Mona—maybe because I want this to succeed too badly. But I trust you. If you say something stinks, there’s a reason for it. Just… let me know if I need to brace for the worst.”",
+            "“I’ll tell you the second I see which way this is going,” she replied."
+          ]
+        },
+        {
+          "heading": "5. The Failed IPO and the Collapse",
+          "paragraphs": [
+            "Mona’s suspicions proved right. The long-awaited infusion of fresh capital never arrived at the scale the founders had promised, and the final, decisive blow came with the failed IPO. Instead of a triumphant market debut and a massive cash injection, the public offering collapsed—the ultimate signal that the project had completely lost the confidence of financiers and investors.",
+            "Once investor backing pulled away and the promises of an extended runway stood exposed with nothing behind them, the company blew past every deadline and literally fell apart. They owed everyone—all 60 engineers, designers, and contractors, left holding empty accounts and bitter disappointment."
+          ]
+        },
+        {
+          "heading": "6. Mona’s “Dark Side” and the Confrontation",
+          "paragraphs": [
+            "When the founders wiped the project from their résumés and prepared to write off the debt, they figured they were dealing with just another disappointed batch of young programmers and gamers.",
+            "They had no idea who had been writing their code.",
+            "She started quietly. In under twenty-four hours, Mona laid bare their private accounts, backups, incriminating emails to investors, and the exact trails of money they had siphoned into personal offshore pockets while telling 60 people there were “no funds.” She froze their access to critical domains and server keys—and sent a short message naming the exact sum and a two-hour deadline.",
+            "One of the owners—an arrogant thirty-year-old wearing an expensive watch and the habit of laughing at other people’s trouble—shot back a mocking reply saying he’d “report her for extortion” and waited for her in the underground garage of their old office, assuming a loud voice would scare her off.",
+            "That was when he met her true dark side.",
+            "Mona didn’t shout. She didn’t threaten. She simply closed the gap between two parked cars, stripped the phone from his hand before he could unlock the screen, and slammed him down onto the hood with her full weight. When he tried to shove her away, he took a short, surgical strike to the ribs that knocked the wind straight out of him, followed by the cold press of her elbow across his throat until his breathing turned shallow and panicked.",
+            "“Listen to me closely,” Mona said barely above a whisper as he hunched over the cold metal. “This isn’t a game with dragons. I spent too many years around people who steal other people’s work and hide behind contracts. I have every transfer, every message, and every password you own. This time, I’m not walking away empty-handed.”",
+            "The owner went pale. Every trace of arrogance vanished in a single second.",
+            "“Okay… okay! I’ll pay!” he gasped, barely pulling in air. “Let me go—I’ll wire it right now!”",
+            "Mona didn’t let go immediately.",
+            "“Not just for me,” she said coldly. “You’re wiring Tim Thompson’s full payout too. Down to the last cent. If I see a single dollar missing, the next message doesn’t go to you—it goes to every investor and the federal commission. Understood?”",
+            "“Understood…” he whispered, his voice shaking.",
+            "That very night, both wires cleared—first Mona’s, and immediately after, Tim’s. Out of the entire 60-person company, only the two of them collected what they were owed. Mona forwarded Tim his share with a short note: “For the dragons and wizards. Now we’re even.”",
+            "Tim was left speechless. His flirting, patient courtship, and genuine kindness toward her had finally paid off in a way nobody could have predicted. Though he never won her love, Tim earned something rarer—a place inside the small, impenetrable circle of people Mona called her own."
+          ]
+        }
+      ]
+    },
+    "mk": {
+      "title": "UNTOLD // САН ФРАНЦИСКО: SILICON VALLEY RUMBLE",
+      "meta": "Ликови: Мона (Mona Cornell) и Тим Томпсон | Извор: www.arlothorne.cv",
+      "sections": [
+        {
+          "heading": "1. Новиот живот и повик за интервју",
+          "paragraphs": [
+            "Откако ги остави униформите и запечатените воени папки зад себе, Мона се врати во Америка со една цврста одлука — никогаш повеќе во Армијата. Се смести во својот мал стан во Сан Франциско — со четири монитори, мирис на силно црно кафе и тишина што никој не ја прекинуваше. Не сакаше шефови, не сакаше рангови и не сакаше прашања.",
+            "Токму затоа платформите како Upwork беа нејзин идеален терен. Една пролетна вечер таму го забележа огласот на мал, гладен за успех тим од млади онлајн гејмери и стартап-ентузијасти. Бараа некој што ќе им го среди јадрото на кодот, мрежната синхронизација и серверската стабилност за нивната амбициозна игра во развој. Мона аплицираше, а само два дена подоцна ја повикаа на онлајн интервју што брзо премина во состанок во живо со двајцата главни луѓе зад проектот."
+          ]
+        },
+        {
+          "heading": "2. Интервјуто и „ситното послушно девојче“",
+          "paragraphs": [
+            "На екранот, и во малата конференциска соба каде што се одржа средбата, сите гледаа во неа со видлива резерва. Мона изгледаше ситно, тивко и ненаметливо — со поглед што не бараше внимание и со смирен тон што оставаше впечаток на ситно, послушно девојче кое навистина ја интересираат само кодови и ништо друго.",
+            "Уште на почетокот на разговорот, еден од основачите — арогантно младо петле со наметлив, самопоуздан став, скапа маица под сако и насмевка на човек што мисли дека веќе знае сè — веднаш ѝ влезе во око. На Мона ѝ беше јасно каков карактер е уште во првите пет минути, но во тој момент најбитно ѝ беше да ја вработат. Сакаше чист ангажман и стабилна работа, па затоа го пушти да зборува.",
+            "— Значи, велиш дека си работила на комплексни серверски системи, — рече арогантниот ко-основач, потпирајќи се на масата со потсмешлив тон. — Ова не е училишен проект, девојче. Имаме тесни рокови, багови што паѓаат под оптоварување и архитектура што мора да издржи десетици илјади играчи. Не ни треба некој што само ќе чита документација.",
+            "Вториот основач климна со глава, додавајќи:",
+            "— Да, искрено, малку сме скептични колку можеш да издржиш кога ќе загусти на два дена пред тест-фаза.",
+            "Мона ги погледна двајцата мирно, без трепкање, и ги демантираше и ги матираше со само две реченици:",
+            "— Првиот баг што ви го руши серверот не е во кодот на играта, туку во лошо синхронизираната репликација на базата што ви ја оставил претходниот тим, и веќе знам каде е рутата што ви го гуши протокот. Ако ви треба некој да ви го реши за четириесет и осум часа наместо да губите три недели, потпишете го договорот — ако не, ќе си најдам друг проект.",
+            "Во собата настана кратка, непријатна тишина. Арогантниот млад ко-основач прво трепна, ја погледна уште еднаш од глава до пети, а потоа задоволно се насмеа:",
+            "— Добро… добро, ми се допаѓа директноста. Ќе ти го пратиме договорот веднаш.",
+            "На крајот од состанокот, истиот тој арогантен основач беше пресреќен што ја имаат во тимот — убеден дека нашле „златна кокошка“ што ќе работи за нив без да прави драма."
+          ]
+        },
+        {
+          "heading": "3. Тим Томпсон — човекот зад чудовиштата",
+          "paragraphs": [
+            "Една доцна вечер, додека главните програмери веќе го напуштаа подот, Мона слезе во студиото за визуелни ефекти на долниот кат за да провери зошто еден од фајловите за осветлување ја кочеше мрежата. Вратата беше полуотворена, а внатре владееше сосема поинаков свет од нејзиниот.",
+            "Беше опкружен со ѕидови од блескави LED-светла и илјадници мали камери за motion capture закачени во совршен прстен, кои ги оживуваа суштествата во нивното ново, дигитално опкружување. На средината од огромниот монитор стоеја 3Д-креатурите на Тим Томпсон — експертот за специјални ефекти што ги создаваше сите монструми, визарди и змејови. И додека беа во фаза на макети, без целосна текстура, изгледаа како живи.",
+            "Мона застана зад него и несвесно го задржа здивот.",
+            "Нивните лица носеа нешто што код ретко може да го создаде: и болка, и гнев, но и чудна, дива радост што некој конечно ги оживува — па макар и во „нереален“ компјутерски свет. А всушност, колку е навистина нереален тој свет веќе не можеше ни да се каже, во време кога луѓето поминуваат повеќе часови во таканаречениот лажен „виртуален“ свет отколку во вистинскиот.",
+            "— Тим… — рече Мона тивко, со поглед заклучен на екранот. — Ова е… неверојатно. Дури и како макети, имаат душа.",
+            "Тим се сврте со онаа негова широка, детска насмевка и веднаш се исправи, како да чекал цел ден само на тој момент.",
+            "— Чекај да го видиш сенчењето на очите кај стариот визард, — рече тој и за момент се најде веднаш до неа, влечејќи ѝ столче, местејќи го аголот на мониторот и подавајќи ѝ чаша свежо кафе што тукушто ја направил. — Сакаш ли да го свртам под друго светло? Или да ја пуштам сцената кога змејот првпат ќе го види сонцето?",
+            "Се трудеше околу неа како пчелка околу најубавиот цвет — внимателен, пресреќен и речиси смешен во својата искреност.",
+            "— Го гледам гневот во неговата вилица, — продолжи Мона, неможејќи да сокрие блага насмевка. — Но и некаква тага. Како да знае дека нема да остане тука засекогаш.",
+            "— Па… — Тим тивко се насмеа и ја погледна право в очи наместо кон екранот. — Можеби сите сме малку како нив. Само сакаме некој да нè види такви какви што сме.",
+            "Нежното кокетирање висеше во воздухот, топло и незаштитено. Мона за миг го задржа погледот, потоа полека ја спушти раката кон шолјата со кафе и го направи својот познат, љубезен чекор назад.",
+            "— Неверојатен си, Тим, — рече меко, но со цврста граница во гласот. — Навистина. Затоа и не сакам да те лажам или да ти дадам нешто што не можам да го дадам. Не е до тебе… туку до мене. Јас едноставно не сум човек за тие работи.",
+            "Едноставно, таа се плашеше да се заљуби. За неа тоа беше болка. Во нејзината глава, сметката беше едноставна и сурова: во љубовта, порано или подоцна, некој некого ќе повреди. А таа веќе имаше видено премногу кршења за да ризикува уште едно.",
+            "Тим воздивна, но не се налути.",
+            "— Во ред е, Мона. Нема да те притискам. Само… не ми забранувај да ти правам кафе и да ти ги покажувам змејовите.",
+            "— Тоа е фер, — одговори таа тивко."
+          ]
+        },
+        {
+          "heading": "4. Скапите коли, сомнителните сметки и разговорот со Тим",
+          "paragraphs": [
+            "Со текот на времето надежната компанија порасна до тим од 60 инженери, дизајнери и аниматори, со сјајни презентации и огромни ветувања. Но кај Мона почна да се буди сериозна загриженост. Нешто не се совпаѓаше. Основачите и дел од луѓето околу врвот веќе возеа скапи, нови автомобили, носеа луксузна облека од брендови што не одговараа на стартап во фаза на развој и постојано парадираа со најнови геџети — иако играта сè уште не беше стартувана и не носеше никаков приход.",
+            "На Мона воопшто не ѝ се допаѓаше таа ситуација. Навиката да гледа зад површината повторно се активираше: тивко и методично почна да собира финансиски податоци, логови за пристап, фактури и банкарски сметки. Кога ги поврза бројките, виде дека дел од парите наместо во инфраструктура и развој, истекуваат кон низа сомнителни сметки и посреднички фирми.",
+            "Една доцна вечер, додека дождот удираше по прозорците на студиото, Мона го повика Тим на страна и му раскажа што нашла. Тим не се сомневаше во проектот — мислеше дека се на добар пат, но сепак ѝ веруваше на Мона.",
+            "— Тим, седни за момент, — му рече Мона, вртејќи го лаптопот кон него за да ги види табелите и изводите. — Не ми се допаѓа како изгледа ова однатре. Играта уште не е пуштена, а горе се возат нови коли, се менува облека и опрема како да сме веќе профитабилна корпорација.",
+            "Тим ги протри рацете, се насмевна малку безгрижно и ја погледна:",
+            "— Еј, знаеш како е во Долинава, Мона. Малку луксуз, малку маркетинг и самодоверба пред лансирање. Јас мислам дека сме на добар пат — змејовите изгледаат одлично, серверите држат, тимот е полн со енергија. Зошто мислиш дека има проблем?",
+            "— Затоа што парите не одат таму каде што велат дека одат, — одговори таа сериозно, покажувајќи му конкретни одливи. — Види ги овие три трансакции од минатиот месец. Истиот ден кога ни кажаа дека мора да се одложи дел од надградбата на серверите, шестцифрена сума заминала кон сметка регистрирана на консултантска фирма без ниту еден вработен и без вистински договор. А еве уште една — префрлена преку две меѓу-сметки во странство, веднаш откако стигна траншата за развој.",
+            "Тим се замисли. Насмевката полека му спласна додека ги следеше бројките со поглед.",
+            "— Чекај… ова навистина изгледа чудно. Но можеби сметководството има некое објаснување што ние не го гледаме? Можеби е некоја правна структура за заштита на IP-то?",
+            "— Можеби, — рече Мона смирено, но со остар тон. — Но кога луѓето што немаат завршен производ трошат како да е веќе готово, а парите исчезнуваат по странични сметки, тоа ретко е добра вест. Не сакам да те плашам, Тим, туку сакам да знаеш што гледам.",
+            "Тим воздивна, ја погледна право в очи и без двоумење рече:",
+            "— Не го гледам истото што го гледаш ти, Мона, можеби затоа што премногу сакам ова да успее. Но ти верувам. Ако ти велиш дека нешто смрди, тогаш има причина зошто така мислиш. Само… кажи ми ако треба да се подготвам за полошо.",
+            "— Ќе ти кажам веднаш штом видам на каде трга работата, — му одговори таа."
+          ]
+        },
+        {
+          "heading": "5. Неуспешното IPO и пропаѓањето на компанијата",
+          "paragraphs": [
+            "Сомнежите на Мона се покажаа оправдани. Долго очекуваното префрлување на свежи средства никогаш не пристигна во обемот што ветуваа основачите, а како последен и решавачки удар дојде неуспешното IPO. Наместо триумфален влез на пазарот и голема финансиска инјекција, планот за излегување на берза пропадна — како конечен сигнал дека проектот целосно ја изгубил довербата кај финансиерите и инвеститорите.",
+            "Кога погледот на инвеститорите се повлече, а ветувањата за пролонгиран старт останаа без покритие, компанијата ги проби сите рокови и буквално пропадна. Останаа должни на сите — на сите 60 инженери, дизајнери и соработници, кои останаа со празни сметки и горчливо разочарување."
+          ]
+        },
+        {
+          "heading": "6. „Темната страна“ на Мона и конфронтацијата",
+          "paragraphs": [
+            "Кога основачите го избришаа проектот од своите биографии и се подготвуваа да го отпишат долгот, мислеа дека имаат работа со уште една разочарана група млади програмери и гејмери.",
+            "Но не знаеја кој им го пишувал кодот.",
+            "Прво тргна тивко. За помалку од дваесет и четири часа, Мона ги соголе нивните приватни сметки, резервните копии, компромитирачките преписки со инвеститорите и точните патеки на парите што ги пренасочиле во сопствени офшор-џебови додека на 60 луѓе им зборувале дека „нема средства“. Ги замрзна нивните пристапи до клучните домени и серверски клучеви — и им испрати кратка порака со точната сума и рок од два часа.",
+            "Едниот од сопствениците — арогантен триесетгодишник со скап часовник и навика да се смее на туѓа мака — одговори со потсмешлива порака дека „ќе ја пријави за изнуда“ и ја пречека во подземната гаража на нивната стара канцеларија, мислејќи дека ќе ја исплаши со висок тон.",
+            "Тогаш ја запозна нејзината вистинска темна страна.",
+            "Мона не викаше. Не се закануваше. Само го заклучи просторот меѓу двата паркирани автомобили, му го одзеде телефонот од рака пред да стигне да отвори екран и го турна со цела тежина врз хаубата. Кога тој се обиде да ја оттурне, доби краток, прецизен удар во ребрата што му го изби воздухот, па ладно притискање на лактот врз вратот додека дишењето не му стана плитко и панично.",
+            "— Слушај ме внимателно, — рече Мона речиси со шепот, додека тој се грчеше врз ладниот метал. — Ова не е игра со змејови. Поминав премногу години покрај луѓе што крадат туѓ труд и се кријат зад договори. Ги имам сите твои префрлувања, сите твои пораки и сите твои лозинки. Овојпат не си заминувам со празни раце.",
+            "Сопственикот пребледе. Целата ароганција исчезна во една секунда.",
+            "— Добро… добро! Ќе платам! — издиша, едвај собирајќи воздух. — Пушти ме, веднаш ќе направам трансфер!",
+            "Мона не го пушти веднаш.",
+            "— Не само за мене, — рече таа ладно. — Ќе ја пуштиш и целата исплата за Тим Томпсон. До последниот цент. Ако видам дека фали еден долар, следната порака не ја добиваш ти, туку сите инвеститори и федералната комисија. Разбрано?",
+            "— Разбрано… — прошепоти тој со треперлив глас.",
+            "Истата вечер, двете уплати легнаа — прво за Мона, а веднаш потоа и за Тим. Од целата компанија од 60 луѓе, само тие двајца си го зедоа своето. Мона му ги префрли парите на Тим со кратка порака: „За змејовите и визардите. Сега сме квит.“",
+            "Тим остана без зборови. Неговото кокетирање, трпеливото додворување и искрената добрина кон неа на крајот се исплатија на начин што никој не можеше да го предвиди. Иако никогаш не ја доби нејзината љубов, Тим доби нешто поретко — место во малиот, непробоен круг на луѓе што Мона ги сметаше за свои."
+          ]
+        }
+      ]
+    }
+  },
+  "phoenix-rise": {
+    "cover": "untold-phoenix-rise.jpg",
+    "en": {
+      "title": "UNTOLD // CHICAGO: THE PHENIX RISE",
+      "meta": "Characters: Kris Barrow, Adam & Arthur Collins | Source: www.arlothorne.cv",
+      "sections": [
+        {
+          "heading": "1. The Gray Glasses",
+          "paragraphs": [
+            "While the official reports on the “Phantom of Qatar” were sealed inside steel filing cabinets and Ronald was quietly retired with full honors, the truth in Afghanistan still found a small crack to leak through. Kris Barrow learned what had happened between Adam and Colonel Ronald.",
+            "From that day on, life there continued as if someone had taken off his rose-colored glasses and replaced them with gray ones—darker ones, to be exact. Everything that once looked like order, honor, and duty suddenly began to bother him. Every order sounded hollow, every salute felt like bad acting. He started questioning himself about what he was even doing there. Was he actually on the right side?",
+            "With his morale completely shattered, Kris Barrow left the Army and returned to America."
+          ]
+        },
+        {
+          "heading": "2. Rock Bottom in Chicago",
+          "paragraphs": [
+            "Coming home wasn’t salvation. Kris Barrow returned to Chicago, but the city he remembered couldn’t heal what he had carried back with him. That was where he hit rock bottom.",
+            "His life turned into hell—both for him and for everyone around him. He spent his nights drinking heavily in dark, suffocating bars, and his days in pointless brawls on the edge of prison. He moved like a lost soul deliberately picking fights just to feel something. He couldn’t erase the memory of the lies at the top, nor the feeling that all his years in uniform had been thrown to the wind.",
+            "One cold Chicago night, Kris Barrow realized he was breaking through even the bottom itself. He sat alone in his dark room with the quiet city behind the glass, and saw only one way out: the cold steel of the 9mm Magnum sitting in front of him.",
+            "But not before hearing Adam’s voice one last time."
+          ]
+        },
+        {
+          "heading": "3. The Night Call and the Fake VIP Jobs",
+          "paragraphs": [
+            "He picked up the phone with a heavy hand and dialed the number he rarely called. Adam answered on the second ring. It didn’t take many words—Kris Barrow sounded too calm, carrying that dangerous, empty silence people have when they’ve already said goodbye to everything.",
+            "Adam immediately recognized the despair in his voice. In a steady, firm tone, he pulled Kris Barrow’s attention away from the dark and decided he wasn’t going to let him sink.",
+            "At first, Adam invented fake VIP clients just to hire him—simply to find a dignified way to put money in his hands, knowing Kris Barrow’s pride would never accept charity. He hired “actors,” staged fake VIP meetings, and set up nonexistent business appointments so Kris Barrow had a reason to get out of bed, put on clean clothes, and stay sharp. What began as an illusion quickly turned into a turning point: Kris Barrow started pulling himself together, and soon real assignments followed. Kris Barrow never learned about the “actors” or the staged meetings, and Adam himself was surprised by the butterfly effect he had triggered with this “real-life prank.”"
+          ]
+        },
+        {
+          "heading": "4. The Boring Meeting and the “Potential Investors”",
+          "paragraphs": [
+            "One late evening, during one of those truly dull staged assignments, four men sat down behind the leather divider of the adjacent booth in a half-empty hotel restaurant. Kris Barrow’s client had been spinning the same empty numbers for an hour about some “consulting project,” so Kris Barrow, seated at the end of his booth out of sheer boredom, quietly began listening in on the table next to him.",
+            "Two of the men were presenting themselves as serious potential investors eager to pour millions into a parcel of land already under development by the older gentleman—a wealthy Chicago builder with silver hair and a calm demeanor. They kept insisting on seeing the parcel and the construction site that very night, even though it was already dark outside.",
+            "At one point, the older man stood up and went to the restroom. The moment he walked away, the other three instantly dropped the act.",
+            "“We’ve got the old man hooked,” the first one said, leaning across the table with a nervous smirk, eyes darting toward the door. “Tonight he won’t be able to resist taking us out there. He thinks he finally found investors to close out the whole project.”",
+            "“And once we get to the site in the dark, nobody’s even going to see us,” the second added, shorter and sharper, twisting a ring on his finger. “It’s Friday. The cash for the workers’ weekly payroll is locked right there in the site safe. We force him to open it, take every last dollar, and we’re out.”",
+            "The third man—younger, an acquaintance of the older builder who was only there as bait so the old man would feel safe—sighed and hesitated:",
+            "“Wait, guys… isn’t taking him all the way out there a little too much? The old man trusts me. He’s not a bad guy, just stubborn.”",
+            "“Stop playing saint,” the second snapped, a threat threading through his voice. “You’re just the bait who brought him here so he wouldn’t suspect a thing. Once it’s pitch dark on that lot, there are no witnesses, no cameras. We take the safe and walk away.”",
+            "“And if he starts pushing back or puts up a fight?” the first asked, lightly touching the inside of his jacket where the steel rested.",
+            "“That’s why you brought your ‘insurance policy,’” the second answered coldly. “Better if there’s no trouble, but if he does something stupid, you know your job.”"
+          ]
+        },
+        {
+          "heading": "5. The Exposure and the Booth Fight",
+          "paragraphs": [
+            "Slowly, without a single sudden move, Kris Barrow shifted slightly to the side of his booth to get a better look over the low wooden divider. Right as the first man leaned down to adjust his jacket, Kris Barrow clearly spotted the pistol tucked into his waistband.",
+            "Only a few minutes later, the older builder returned from the restroom and sat back down at their table.",
+            "“Sorry, took me a minute,” the old man said calmly. “So, if you really want to see the lot even though it’s dark, we can head out—”",
+            "Before he could finish, Kris Barrow rose from his booth, stepped around the leather divider, and sat straight down beside the old man at their table. Looking him dead in the eye, Kris Barrow spoke in a calm, steel-edged voice:",
+            "“These monkeys are setting you up to steal the cash from your construction site—and they’ll probably kill you too. You’re safe right here with me and the cameras all around us.”",
+            "For a split second, dead silence fell over the restaurant.",
+            "In the very next instant, the man with the pistol lunged straight for Kris Barrow—jumping up abruptly and reaching inside his jacket. Kris Barrow was half a second faster. With one clean, lightning-fast boxing punch straight to the jaw, he knocked the attacker out cold on the spot. The man crashed heavily onto the carpet, and Kris Barrow immediately took the gun from him and slid it out of reach.",
+            "Blinded by panic and rage, the second conspirator threw himself across the booth table at Kris Barrow. Kris Barrow coolly stepped back half a pace, slipped the swing, grabbed the man by the head, and slammed him down onto the heavy table with controlled, brutal force. The impact left him breathless and stunned across the wood.",
+            "The third man—the acquaintance acting as bait—stayed frozen in his seat, hands raised and face as white as a sheet. He didn’t even try to run. He immediately confessed everything: how he’d been brought in to lure the builder, who dreamed up the “investors” scam, and how they planned to empty the payroll safe."
+          ]
+        },
+        {
+          "heading": "6. The Warehouse Ambush — Loyalty and Steel",
+          "paragraphs": [
+            "By the third month after the older builder hired him, Kris Barrow had almost completely regained his old military discipline. He didn’t drink, slept and woke on schedule, and every movement he made was calculated. The old man, whose name was Arthur Collins, began treating him not like a hired guard, but like a man he trusted with his own skin.",
+            "But the “rats” inside Arthur’s company didn’t go down without a fight.",
+            "One late, rainy night, after Arthur fired two corrupt procurement directors and reported them to his lawyers, Kris Barrow drove him out to an old warehouse to retrieve the last physical folders of contracts. Just as the black SUV pulled up to the closed iron gate, two dark sedans slid out of the shadows and blocked them from behind.",
+            "Kris Barrow didn’t panic. He didn’t raise his voice. He simply checked the rearview mirror and killed the engine.",
+            "“Arthur,” he said quietly, without a sudden motion. “Head down. Don’t step out of the car until I tell you.”",
+            "“Kris Barrow, what’s going on?” the old man asked, gripping his leather briefcase.",
+            "“Stay down and lock the doors.”",
+            "Kris Barrow stepped out into the rain at a measured pace, his right hand relaxed beside his coat. Three men were already closing in with the shadows behind them. The first pulled a sawed-off shotgun, the second held an iron pipe, and the third started circling toward Arthur’s side of the SUV.",
+            "“Step away from the car, bodyguard!” the man with the shotgun shouted. “We’ve got no business with you—just the old man!”",
+            "Kris Barrow didn’t move. For him, loyalty wasn’t a matter of price—it was principle.",
+            "“As long as I’m standing here, you’re not getting within a step of him.”",
+            "Before the attacker could bring the shotgun up to chest level, Kris Barrow dropped a fraction, stepped off-line, and drew his pistol—one single, surgical shot into the gunman’s shoulder. Not to kill, just to disable. The shotgun clattered onto the wet asphalt with a metallic ring.",
+            "In the exact same beat, the second man rushed in with a wide swing of the iron pipe. Kris Barrow holstered his pistol in a fraction of a second—there was no need to fire again. He met the swing on the inside of his left forearm, broke the attacker’s balance with a sharp kick to the knee, and drove his right elbow straight under the man’s chin. The attacker dropped to his knees in a puddle, the pipe spinning out of his grip.",
+            "Only the third remained—already reaching for the passenger door where Arthur sat.",
+            "Kris Barrow pivoted with terrifying speed, covered the four meters across the mud, and caught the man by the collar the exact moment he raised a hand to shatter the glass. He spun him around, slammed his back against the mud-slick side of the SUV, and pinned a knee into his ribs. Then, calmly and without even breathing hard, he pressed the cold barrel of his pistol right beside the man’s ear.",
+            "“Tell me who paid you,” Kris Barrow said barely above a whisper, rain running down his face. “Or I’m telling you my finger slips in the next second.”",
+            "The man cracked immediately under the pressure. In under ten seconds, Kris Barrow had the names of both former directors and the address where they were hiding.",
+            "When police sirens began echoing in the distance, Kris Barrow unlocked the passenger door. Arthur stepped out slowly, trembling slightly from shock, yet wearing a look of deep respect Kris Barrow hadn’t seen since before Afghanistan.",
+            "“You saved my life… a second time,” the old man whispered.",
+            "“Just doing my job, Arthur,” Kris Barrow replied calmly, wiping blood off his knuckles with a handkerchief. “Let’s go home.”"
+          ]
+        },
+        {
+          "heading": "7. The “Rats,” Chicago’s Elite, and Adam’s Call",
+          "paragraphs": [
+            "After that night at the warehouse, the “rats” ended up behind bars, and Kris Barrow stayed with Arthur for three more months—until the entire company was clean and secure.",
+            "That six-month run was the true stepping stone to Kris Barrow’s transformation. The man who only yesterday had been standing on the edge of the abyss with a 9mm Magnum on the table now stood upright, sober, loyal, and in ironclad self-control—equally dangerous with his bare hands or a weapon.",
+            "Before long, Chicago’s business elite—CEOs, investors, and major company owners—lined up as if competing to hire Kris Barrow for personal and corporate security.",
+            "And right then, when Kris Barrow was finally standing solidly on his own two feet with a reputation as someone you couldn’t break through, Adam called.",
+            "With that phone call began a brand-new chapter—MPforce."
+          ]
+        }
+      ]
+    },
+    "mk": {
+      "title": "UNTOLD // ЧИКАГО: THE PHENIX RISE",
+      "meta": "Ликови: Крис Бароу, Адам и Артур Колинс | Извор: www.arlothorne.cv",
+      "sections": [
+        {
+          "heading": "1. Сивите очила",
+          "paragraphs": [
+            "Додека официјалните извештаи за „Фантомот од Катар“ беа запечатени во метални фиоки, а Роналд тивко пензиониран со сите почести, вистината во Авганистан сепак најде мала пукнатина низ која процури. Крис Бароу дозна за случката со Адам и Полковник Роналд.",
+            "Од тој ден, животот таму му продолжи како некој да му ги извадил розевите очила и му ставил сиви — поточно, помрачни. Сè што порано му изгледаше како ред, чест и должност, одеднаш почна да му пречи. Секоја наредба му звучеше шупливо, секое салутирање му изгледаше како лоша глума. Почна да се преиспитува самиот себе што всушност прави таму. Дали воопшто е на вистинската страна?",
+            "Со целосно уништен морал, Крис Бароу ја напушти Армијата и се врати во Америка."
+          ]
+        },
+        {
+          "heading": "2. Дното во Чикаго",
+          "paragraphs": [
+            "Враќањето дома не беше спас. Крис Бароу се врати во Чикаго, но градот што го паметеше не можеше да го залечи она што го донесе со себе. Таму го допре дното.",
+            "Животот му стана пекол — и нему, и на сите околу него. Ноќите ги поминуваше во пијанства низ темни, задавени барови, а деновите во бесмислени тепачки на работ на затвор. Се движеше како изгубена душа што намерно бара проблем само за да почувствува барем нешто. Не можеше да ја избрише глетката од лагите на врвот, ниту чувството дека сите години во униформа биле фрлени во ветер.",
+            "Една студена чикашка ноќ, Крис Бароу сфати дека веќе го пробива и самото дно. Седеше сам во мрачната соба, со тивкиот град зад прозорецот, и единственото решение го виде во ладниот челик на 9-милиметарскиот магнум пред себе.",
+            "Но не пред да го слушне Адам за последен пат."
+          ]
+        },
+        {
+          "heading": "3. Повикот во ноќта и фејк ВИП-ангажманите",
+          "paragraphs": [
+            "Го зеде телефонот со тешка рака и го сврте бројот што ретко го вртеше. Адам крена по второто ѕвонење. Не му требаа многу зборови — Крис Бароу звучеше премногу мирно, со онаа опасна, празна тишина што ја имаат луѓето кога веќе се простиле од сè.",
+            "Адам веднаш го препозна очајот во неговиот глас. Со мирен, но цврст тон му го сврте вниманието од темнината и реши дека нема да го остави да потоне.",
+            "Адам на почетокот измислуваше ВИП личности само за да го ангажира — т.е. само за да најде достоинствен начин да му даде пари, знаејќи дека гордоста на Крис Бароу никогаш нема да прифати милостиња. Организираше „глумци“, фејк ВИП-состаноци и непостоечки бизнис-средби само за Крис Бароу да има причина да стане од кревет, да се облече чисто и да стои на штрек. Она што беше илузија набрзо се претвори во пресвртница: Крис Бароу почна да се созема, а потоа почнаа и вистински ангажмани. Крис Бароу никогаш не дозна за „глумците“ и наместените средби, а Адам и самиот се изненади од butterfly ефектот што го постигна со овој „вистински пранк“."
+          ]
+        },
+        {
+          "heading": "4. Досадната средба и „потенцијалните инвеститори“",
+          "paragraphs": [
+            "Една доцна вечер, при една навистина досадна средба од наместените, во полупразниот хотелски ресторан зад кожната преграда на нивното сепаре седнаа четворица луѓе. Клиентот на Крис Бароу цел час ги вртеше истите празни бројки за некој „консултантски проект“, па Крис Бароу, седнат на крајот од своето сепаре во чиста досада, почна ненаметливо да ги слуша тие до него.",
+            "Двајца од нив се претставуваа како сериозни, потенцијални инвеститори заинтересирани да влезат со милиони во една веќе започната парцела на постариот господин — богат градежник од Чикаго со побелена коса и мирен став. Упорно инсистираа да ја видат парцелата и градилиштето уште истата вечер, иако надвор веќе беше темно.",
+            "Во еден момент, постариот стана и отиде до тоалетот. Штом се оддалечи, останатите тројца веднаш ги сменија тонот и позата.",
+            "— Добро го фативме стариот, — рече првиот, наведнувајќи се над масата со нервозна насмевка и поглед вперен кон вратата. — Вечерва не може да одолее да нè однесе. Мисли дека конечно нашол инвеститори што ќе ја затворат целата конструкција за парцелата.",
+            "— А кога ќе стигнеме на градилиштето во темницата, никој нема ни да нè види, — се надоврза вториот, понизок и поостар, додека си го вртеше прстенот на раката. — Петок е. Кешот за неделната исплата на работниците му е заклучен таму во сефот. Ќе го натераме да го отвори, ќе го земеме сè до последниот долар и готово.",
+            "Третиот — помлад, познаник на стариот што служеше само како мамец за градежникот да се чувствува сигурно — воздивна и малку се подзамисли:",
+            "— Чекајте, луѓе… нели е малку премногу да го носиме дури таму? Стариот ми верува. Не е лош човек, само е тврдоглав.",
+            "— Престани да глумиш светец, — го пресече вториот, а во гласот му се осети закана. — Ти си само мамецот што го донесе да не се сомнева. Штом ќе се стемни целосно на парцелата, нема сведоци, нема камери. Го земаме сефот и си одиме.",
+            "— А ако почне да се буни или да се спротивстави? — праша првиот, допирајќи ја внатрешната страна на сакото каде што му лежеше металот.",
+            "— Затоа го носиш ти твојот „осигурувач“, — одговори вториот ладно. — Подобро да нема проблем, ама ако направи глупост, знаеш што ти е работа."
+          ]
+        },
+        {
+          "heading": "5. Разобличувањето и тепачката кај сепарето",
+          "paragraphs": [
+            "Крис Бароу полека, без ниту еден нагол гест, се премести малку настрана во своето сепаре за подобро да ги види преку ниската дрвена преграда. Токму кога првиот се поднаведна да си го намести сакото, Крис Бароу јасно го виде пиштолот заден кај неговиот појас.",
+            "Само неколку минути подоцна, постариот градежник се врати од тоалетот и им седна на масата.",
+            "— Извинете, малку се задржав, — рече стариот мирно. — Епа вака, ако навистина сакате да ја видите парцелата иако е темно, можеме да тргнеме…",
+            "Но пред да заврши, Крис Бароу стана од своето сепаре, помина покрај кожната преграда и директно седна до стариот на нивната маса. Потоа го погледна право в очи и со мирен, но челичен глас му се обрати:",
+            "— Овие мајмуни те местат да ти го земат кешот од градилиштето, а сигурно и ќе те убијат. Овде си на сигурно со мене и со камерите околу нас.",
+            "Во ресторанот за момент завладеа мртва тишина.",
+            "Во истиот миг, оној со пиштолот се пушти директно кон Крис Бароу — скокна нагло и посегна кон сакото. Но Крис Бароу беше за половина секунда побрз. Со еден чист, молскавичен боксерски погодок право во челустата, го нокаутира напаѓачот на лице место. Човекот се сруши тешко на тепихот, а Крис Бароу веднаш му го зеде пиштолот и го тргна настрана.",
+            "Вториот заговорник, заслепен од паника и бес, се фрли преку масата на сепарето кон Крис Бароу. Крис Бароу ладно се повлече назад за чекор, го избегна замавот, го фати за глава и со контролирана, но сурова сила го тресна од тешката маса. Ударот го остави без здив и зашеметен врз дрвото.",
+            "Третиот — оној што беше само мамец и познаник на стариот — остана закован на место, со рацете кренати и лице бело како крпа. Не проба ни да бега. Веднаш призна сè: како бил вклучен да го намами градежникот, кој го смислил планот со „инвеститорите“ и како требало да го испразнат сефот за неделната исплата."
+          ]
+        },
+        {
+          "heading": "6. Заседата во магацинот — лојалност и челик",
+          "paragraphs": [
+            "Веќе третиот месец откако стариот градежник го ангажираше, Крис Бароу речиси целосно си ја врати старата воена дисциплина. Не пиеше, легнуваше и стануваше на време, а секое движење му беше пресметано. Стариот, чие име беше Артур Колинс, почна да го третира не како обичен чувар, туку како човек на кого му ја доверува сопствената кожа.",
+            "Но „стаорците“ во фирмата на Артур не се даваа без борба.",
+            "Една доцна, дождлива ноќ, откако Артур ги отпушти двајцата корумпирани директори за набавки и ги пријави кај своите адвокати, Крис Бароу го возеше кон стариот магацин за да ги земе последните физички папки со договори. Токму кога црниот теренец застана пред затворената железна капија, од темнината излегоа два темни седани и им го блокираа излезот одзади.",
+            "Крис Бароу не паничеше. Не го крена гласот. Само го погледна ретровизорот и го изгаси моторот.",
+            "— Артур, — рече тивко, без ниту еден нагол потег. — Главата долу. Не излегувај од колата додека не ти кажам.",
+            "— Крис Бароу, што се случува? — праша стариот, стегајќи ја кожната чанта.",
+            "— Остани долу и заклучи ги вратите.",
+            "Крис Бароу излезе на дождот со смирен чекор, со десната рака опуштена покрај палтото. Тројца мажи веќе се приближуваа со сенките зад себе. Првиот извади скратена пушка, вториот држеше железна шипка, а третиот се обидуваше да заобиколи од страната на Артур.",
+            "— Тргни се од колата, бодигард! — викна оној со пушката. — Немаш работа со нас, само со стариот!",
+            "Крис Бароу не се тргна. Лојалноста кај него не беше прашање на цена, туку на принцип.",
+            "— Додека сум јас овде, нема да му се приближите ни на чекор.",
+            "Пред напаѓачот да стигне да ја крене пушката на висина на градите, Крис Бароу се спушти за нијанса, зачекори во страна и го извлече својот пиштол — еден единствен, прецизен истрел во рамото на оној со пушката. Не да го убие, туку да го онеспособи. Пушката тресна на мокриот асфалт со метален одзив.",
+            "Во истиот момент, вториот со железната шипка се пушти кон него со широк замав. Крис Бароу го врати пиштолот во футролата за дел од секунда — немаше потреба да пука повторно. Го дочека замавот на шипката со внатрешната страна на левата подлактица, го скрши балансот на напаѓачот со остар удар во коленото, па со десниот лакт го погоди право под брадата. Човекот се сруши на коленици во барата, а шипката му испадна од рака.",
+            "Остануваше третиот — оној што веќе посегнуваше кон вратата на совозачот каде што седеше Артур.",
+            "Крис Бароу се сврте со застрашувачка брзина, ги помина четирите метри преку калта и го фати за јаката точно кога тој ја крена раката да го скрши стаклото. Го заврти околу својата оска, го тресна со грбот од калта на автомобилот и му го притисна коленото врз ребрата. Потоа, со мирен глас и без да се задише, ја стави ладната цевка на пиштолот точно до неговото уво.",
+            "— Кажи ми кој те плати, — рече Крис Бароу речиси со шепот, додека дождот му се сливаше по лицето. — Или ти кажувам дека следната секунда ќе ми лизне прстот.",
+            "Човекот веднаш пукна под притисокот. За помалку од десет секунди, Крис Бароу ги имаше имињата на двајцата поранешни директори и местото каде што се криеја.",
+            "Кога сирените на полицијата почнаа да се слушаат во далечината, Крис Бароу ја отклучи вратата од совозачот. Артур излезе бавно, треперејќи малку од шокот, но со поглед полн со почит каков што Крис Бароу не беше видел уште од времето пред Авганистан.",
+            "— Ми го спаси животот… вторпат, — прошепоти стариот.",
+            "— Само си ја работам работата, Артур, — одговори Крис Бароу мирно, бришејќи ја крвта од зглобовите со марамче. — Ајде да одиме дома."
+          ]
+        },
+        {
+          "heading": "7. „Стаорците“, кремот на Чикаго и повикот на Адам",
+          "paragraphs": [
+            "По таа ноќ во магацинот, „стаорците“ завршија зад решетки, а Крис Бароу остана кај Артур уште три месеци — додека целата фирма не беше целосно исчистена и безбедна.",
+            "Таа шестмесечна соработка беше вистинската отскочна даска кон целосната промена на Крис Бароу. Човекот што до вчера беше на работ на бездната, со 9-милиметарскиот магнум на маса, сега стоеше исправено, трезно, лојално и со челична самоконтрола — подеднакво опасен и со голи раце и со оружје.",
+            "Наскоро почнаа да се редат луѓето од бизнис-кремот на Чикаго — директори, инвеститори и сопственици на големи компании — како да се натпреваруваа кој повеќе ќе го ангажира Крис Бароу за лична и корпоративна безбедност.",
+            "И токму тогаш, кога Крис Бароу повторно си стоеше цврсто на нозе и веќе имаше репутација на човек што не го пробиваш, му се јави Адам.",
+            "Со тој повик почнуваше ново поглавје — МПфорс."
+          ]
+        }
+      ]
+    }
+  }
+}
