@@ -161,10 +161,8 @@
     .viewer-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--border-grid); padding-bottom: 14px; margin-bottom: 20px; }
     .viewer-header h3 { font-family: var(--font-mono-head); font-size: 1.6rem; color: var(--virus-lime); letter-spacing: 0.05em; }
     .viewer-actions { display: flex; align-items: center; gap: 10px; }
-    .lang-btn, .close-btn { font-family: var(--font-mono-code); font-size: 0.78rem; background: rgba(10, 18, 12, 0.85); border: 1px solid var(--border-grid); color: var(--text-main); padding: 7px 12px; cursor: pointer; }
-    .lang-btn.active { border-color: var(--virus-lime); color: var(--virus-lime); }
-    .lang-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-    .close-btn:hover, .lang-btn:not(:disabled):hover { border-color: var(--virus-lime); color: var(--virus-lime); }
+    .close-btn { font-family: var(--font-mono-code); font-size: 0.78rem; background: rgba(10, 18, 12, 0.85); border: 1px solid var(--border-grid); color: var(--text-main); padding: 7px 12px; cursor: pointer; }
+    .close-btn:hover { border-color: var(--virus-lime); color: var(--virus-lime); }
     .viewer-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 30px; }
     .timeline { position: relative; padding-left: 26px; border-left: 2px solid var(--matrix-green); }
     .timeline-item { position: relative; margin-bottom: 20px; }
@@ -176,7 +174,6 @@
     .profile-box ul { padding-left: 18px; }
     .profile-box li { font-size: 0.9rem; color: #d7e5da; margin-bottom: 10px; }
 
-    /* The Untolds — Companion Story Shelf & Reader */
     .untolds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
     .untold-book-card {
       text-align: left; width: 100%; background: linear-gradient(180deg, #15261a 0%, #0e1a12 100%);
@@ -211,10 +208,7 @@
     .story-reader-body p { margin-bottom: 18px; text-indent: 1.5em; }
     .story-reader-body p:first-of-type { text-indent: 0; }
 
-    .status-note {
-      margin-top: 14px; font-family: var(--font-mono-code); font-size: 0.78rem;
-      color: var(--amber-warn); display: none;
-    }
+    .status-note { margin-top: 14px; font-family: var(--font-mono-code); font-size: 0.78rem; color: var(--amber-warn); display: none; }
     .status-note.visible { display: block; }
 
     .shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -303,7 +297,7 @@
             <div class="book-body">
               <h3>Zero Trust</h3>
               <p>Book 1 in the series—launching Adam Sands, Mona Cornell, and Kris Barrow.</p>
-              <button type="button" class="btn btn-primary" data-notice="Amazon KDP link will be attached once live approval finishes.">BUY ON AMAZON ($2.99)</button>
+              <a href="https://www.amazon.com/dp/B0HX3XQ14D" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BUY ON AMAZON ($2.99)</a>
             </div>
           </article>
           <article class="book-card">
@@ -331,7 +325,6 @@
             </div>
           </article>
         </div>
-        <div class="notice-banner" id="trilogyNotice" role="status" aria-live="polite"></div>
       </div>
     </section>
 
@@ -395,7 +388,7 @@
               <div class="untold-label">STORY 01 // AFGHANISTAN</div>
               <h3>Afghan Shadow – Phantom of Qatar</h3>
               <p>Recurring Qatar-bound payouts, scrubbed logs, Sharim’s convoy trail, and Colonel Ronald.</p>
-              <div class="untold-book-footer"><span>EN EDITION</span><span>OPEN STORY &rarr;</span></div>
+              <div class="untold-book-footer"><span>ENGLISH EDITION</span><span>OPEN STORY &rarr;</span></div>
             </div>
           </button>
 
@@ -412,7 +405,7 @@
               <div class="untold-label">STORY 02 // SAN FRANCISCO</div>
               <h3>Silicon Valley Rumble</h3>
               <p>Mona Cornell, Tim Thompson, a failed IPO, offshore drains, and a midnight garage reckoning.</p>
-              <div class="untold-book-footer"><span>EN + MK</span><span>OPEN STORY &rarr;</span></div>
+              <div class="untold-book-footer"><span>ENGLISH EDITION</span><span>OPEN STORY &rarr;</span></div>
             </div>
           </button>
 
@@ -429,7 +422,7 @@
               <div class="untold-label">STORY 03 // CHICAGO</div>
               <h3>The Phoenix Rise</h3>
               <p>Kris Barrow’s descent after Afghanistan, Adam’s staged VIP lifeline, Arthur Collins, and the warehouse ambush.</p>
-              <div class="untold-book-footer"><span>EN + MK</span><span>OPEN STORY &rarr;</span></div>
+              <div class="untold-book-footer"><span>ENGLISH EDITION</span><span>OPEN STORY &rarr;</span></div>
             </div>
           </button>
         </div>
@@ -438,8 +431,6 @@
           <div class="viewer-header">
             <h3 id="storyTitle">UNTOLD //</h3>
             <div class="viewer-actions">
-              <button type="button" class="lang-btn active" id="langEnBtn" data-lang="en">EN</button>
-              <button type="button" class="lang-btn" id="langMkBtn" data-lang="mk">MK</button>
               <button type="button" class="close-btn" id="closeStoryBtn">[CLOSE STORY X]</button>
             </div>
           </div>
@@ -512,7 +503,6 @@
     });
 
     function showNotice(id, msg) { const el = document.getElementById(id); if (el) { el.textContent = msg; el.classList.add('visible'); } }
-    document.querySelectorAll('[data-notice]').forEach(b => b.addEventListener('click', () => showNotice('trilogyNotice', b.dataset.notice)));
     document.querySelectorAll('[data-shop-notify]').forEach(b => b.addEventListener('click', () => showNotice('shopNotice', `Alert queued for "${b.dataset.shopNotify}".`)));
 
     const dossiers = {
@@ -533,7 +523,6 @@
     let untoldsStories = {};
     let untoldsLoaded = false;
     let activeStoryId = null;
-    let activeStoryLang = 'en';
 
     async function loadUntoldsJson() {
       const statusEl = document.getElementById('untoldsStatus');
@@ -560,7 +549,7 @@
       const coverImg = document.getElementById('readerCoverImg');
       const coverCaption = document.getElementById('readerCoverCaption');
 
-      if (!entry) {
+      if (!entry || !entry.en) {
         titleEl.textContent = 'UNTOLD // UNAVAILABLE';
         metaEl.textContent = '';
         coverImg.classList.add('is-missing');
@@ -569,15 +558,7 @@
         return;
       }
 
-      const hasMk = Boolean(entry.mk);
-      const mkBtn = document.getElementById('langMkBtn');
-      const enBtn = document.getElementById('langEnBtn');
-      mkBtn.disabled = !hasMk;
-      if (!hasMk && activeStoryLang === 'mk') activeStoryLang = 'en';
-      enBtn.classList.toggle('active', activeStoryLang === 'en');
-      mkBtn.classList.toggle('active', activeStoryLang === 'mk');
-
-      const data = entry[activeStoryLang] || entry.en;
+      const data = entry.en;
       titleEl.textContent = data.title;
       metaEl.textContent = data.meta;
 
@@ -586,7 +567,7 @@
         coverImg.src = entry.cover;
         coverImg.alt = data.title;
         coverImg.onerror = () => coverImg.classList.add('is-missing');
-        coverCaption.textContent = activeStoryLang === 'mk' ? 'Недораскажана приказна' : 'Untold Story';
+        coverCaption.textContent = 'Untold Story';
       } else {
         coverImg.classList.add('is-missing');
         coverCaption.textContent = '';
@@ -600,7 +581,6 @@
     async function openStory(id) {
       if (!untoldsLoaded) await loadUntoldsJson();
       activeStoryId = id;
-      activeStoryLang = 'en';
 
       document.querySelectorAll('.untold-book-card').forEach(el => {
         const active = el.dataset.storyId === id;
@@ -615,8 +595,6 @@
     }
 
     document.querySelectorAll('.untold-book-card').forEach(c => c.addEventListener('click', () => openStory(c.dataset.storyId)));
-    document.getElementById('langEnBtn').addEventListener('click', () => { activeStoryLang = 'en'; renderStory(); });
-    document.getElementById('langMkBtn').addEventListener('click', () => { if (untoldsStories[activeStoryId]?.mk) { activeStoryLang = 'mk'; renderStory(); } });
     document.getElementById('closeStoryBtn').addEventListener('click', () => {
       activeStoryId = null;
       document.getElementById('storyViewer').classList.remove('visible');
