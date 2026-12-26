@@ -4,7 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ARLO THORNE // Official Dossier &amp; Trilogy Portal</title>
-  <meta name="description" content="Official portal for Arlo Thorne and the MPFORCE techno-thriller trilogy: Zero Trust, Testnet, and Waves." />
+  <meta name="description" content="Official portal for Arlo Thorne (written Zero Trust in 2024) and the MPFORCE techno-thriller trilogy: Zero Trust, Testnet, and Waves." />
+  <link rel="canonical" href="https://www.arlothorne.work/" />
+  <meta property="og:title" content="ARLO THORNE // Official Dossier &amp; Trilogy Portal" />
+  <meta property="og:description" content="Modern techno-thrillers, MPFORCE dossiers, and The Untolds companion dispatches." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.arlothorne.work/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
@@ -51,7 +56,8 @@
       background: rgba(10, 18, 12, 0.88); backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-grid);
     }
-    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 16px; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
     .brand {
       font-family: var(--font-mono-head); font-size: 1.3rem; letter-spacing: 0.12em;
       color: var(--matrix-green); display: flex; align-items: center; gap: 10px;
@@ -62,9 +68,20 @@
       box-shadow: 0 0 12px var(--virus-lime); animation: pulse 1.6s infinite;
     }
     @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.75); opacity: 0.45; } }
-    nav ul { list-style: none; display: flex; gap: 22px; font-family: var(--font-mono-code); font-size: 0.8rem; letter-spacing: 0.06em; }
+    nav ul { list-style: none; display: flex; gap: 20px; font-family: var(--font-mono-code); font-size: 0.8rem; letter-spacing: 0.06em; }
     nav a { color: var(--text-muted); transition: color 0.2s ease, text-shadow 0.2s ease; }
     nav a:hover { color: var(--virus-lime); text-shadow: 0 0 10px var(--virus-glow); }
+
+    .social-links, .footer-socials { display: flex; align-items: center; gap: 8px; font-family: var(--font-mono-code); font-size: 0.76rem; }
+    .social-links a {
+      border: 1px solid var(--border-grid);
+      padding: 5px 9px;
+      color: var(--text-muted);
+      background: rgba(17, 30, 20, 0.75);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+    .social-links a:hover, .footer-socials a:hover { border-color: var(--virus-lime); color: var(--virus-lime); }
+    .footer-socials { justify-content: center; margin-top: 12px; color: var(--text-muted); }
 
     .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--border-grid); }
     .terminal-bar {
@@ -76,10 +93,10 @@
     .hero-title { font-family: var(--font-mono-head); font-size: clamp(2.2rem, 4.5vw, 3.6rem); line-height: 1.08; letter-spacing: 0.04em; margin-bottom: 18px; color: #fff; }
     .hero-title span { color: var(--matrix-green); text-shadow: 0 0 18px rgba(34, 255, 85, 0.35); }
     .hero-subtitle { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 28px; max-width: 580px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
     .btn {
-      font-family: var(--font-mono-code); font-size: 0.84rem; padding: 12px 22px;
+      font-family: var(--font-mono-code); font-size: 0.84rem; padding: 12px 20px;
       border: 1px solid var(--matrix-green); letter-spacing: 0.06em; transition: all 0.2s ease;
       cursor: pointer; display: inline-block; text-align: center; background: transparent;
     }
@@ -131,7 +148,11 @@
     .overlay-title { font-family: var(--font-mono-head); font-size: 1.9rem; color: #fff; letter-spacing: 0.08em; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8); }
     .book-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
     .book-body h3 { font-family: var(--font-mono-head); font-size: 1.35rem; color: #fff; margin-bottom: 8px; }
-    .book-body p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px; flex: 1; }
+    .book-body p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 14px; flex: 1; }
+    .book-quote {
+      font-size: 0.8rem; font-style: italic; color: #cfe0d3;
+      border-left: 2px solid var(--matrix-green); padding-left: 10px; margin-bottom: 16px;
+    }
 
     .dossier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding-top: 16px; }
     .police-folder {
@@ -227,7 +248,8 @@
       .hero-grid, .trilogy-grid, .dossier-grid, .untolds-grid, .shop-grid, .viewer-grid, .book-reader-layout { grid-template-columns: 1fr; }
       .book-reader-cover { position: static; max-width: 280px; }
       .book-pages { padding: 22px; }
-      nav ul { gap: 12px; font-size: 0.72rem; }
+      .nav-right { gap: 10px; }
+      nav ul { gap: 10px; font-size: 0.7rem; }
     }
   </style>
 </head>
@@ -237,15 +259,21 @@
   <header>
     <div class="container nav-inner">
       <div class="brand"><span class="brand-dot"></span><span>ARLO THORNE</span></div>
-      <nav aria-label="Primary navigation">
-        <ul>
-          <li><a href="#author">AUTHOR</a></li>
-          <li><a href="#trilogy">TRILOGY</a></li>
-          <li><a href="#dossiers">MPFORCE FILES</a></li>
-          <li><a href="#untolds">UNTOLDS</a></li>
-          <li><a href="#shop">GIFT SHOP</a></li>
-        </ul>
-      </nav>
+      <div class="nav-right">
+        <nav aria-label="Primary navigation">
+          <ul>
+            <li><a href="#author">AUTHOR</a></li>
+            <li><a href="#trilogy">TRILOGY</a></li>
+            <li><a href="#dossiers">MPFORCE FILES</a></li>
+            <li><a href="#untolds">UNTOLDS</a></li>
+            <li><a href="#shop">GIFT SHOP</a></li>
+          </ul>
+        </nav>
+        <div class="social-links" aria-label="Official social channels">
+          <a href="https://x.com/ArloThorneWrite" target="_blank" rel="noopener noreferrer" aria-label="Arlo Thorne on X">X</a>
+          <a href="https://www.instagram.com/arlo_thorne/" target="_blank" rel="noopener noreferrer" aria-label="Arlo Thorne on Instagram">IG</a>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -263,6 +291,8 @@
             <div class="cta-row">
               <a href="#trilogy" class="btn btn-primary">VIEW THE TRILOGY</a>
               <a href="#untolds" class="btn btn-outline">READ THE UNTOLDS</a>
+              <a href="https://x.com/ArloThorneWrite" target="_blank" rel="noopener noreferrer" class="btn btn-outline">FOLLOW ON X</a>
+              <a href="https://www.instagram.com/arlo_thorne/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">INSTAGRAM</a>
             </div>
           </div>
 
@@ -272,7 +302,7 @@
             <div class="meta-line">BORN: <span>28.09.1977</span> &nbsp;|&nbsp; ORIGIN: <span>UNDISCLOSED</span><br />NATIONALITY: <span>CITIZEN OF EARTH</span></div>
             <p>
               Arlo Thorne is a true cosmopolitan who never reveals his birthplace or nationality—<em>“I am a citizen of Earth.”</em>
-              Economics, mysteries, puzzles, and the deductive spirit of Sherlock Holmes shape his trilogy:
+              Economics, mysteries, puzzles, and the deductive spirit of Sherlock Holmes shape his trilogy (<strong>Zero Trust</strong>, written in 2024):
               <strong>Zero Trust</strong>, <strong>Testnet</strong>, and <strong>Waves</strong>.
             </p>
           </aside>
@@ -290,14 +320,15 @@
         <div class="trilogy-grid">
           <article class="book-card">
             <div class="cover-wrap">
-              <span class="cover-badge">BOOK 01 // LIVE ON KDP</span>
+              <span class="cover-badge">BOOK 01 // WRITTEN 2024 · LIVE</span>
               <img src="zero-trust-cover.jpg" alt="Zero Trust Book Cover" class="cover-img" data-fallback="ztFallback" />
               <div class="coming-soon-overlay" id="ztFallback" style="display:none;"><div class="overlay-title">ZERO TRUST</div></div>
             </div>
             <div class="book-body">
               <h3>Zero Trust</h3>
-              <p>Book 1 in the series—launching Adam Sands, Mona Cornell, and Kris Barrow.</p>
-             <a href="https://www.amazon.com/dp/B0HX3XQ14D" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BUY ON AMAZON ($3.26)</a>
+              <p>A modern techno-thriller launching Adam Sands, Mona Cornell, and Kris Barrow after a sudden death on Victory Lane.</p>
+              <div class="book-quote">“A razor-sharp modern techno-thriller... sets an electrifying foundation for the trilogy.” — AI Thriller Analyst</div>
+              <a href="https://www.amazon.com/dp/B0HX3XQ14D" target="_blank" rel="noopener noreferrer" class="btn btn-primary">BUY ON AMAZON ($3.26)</a>
             </div>
           </article>
           <article class="book-card">
@@ -308,7 +339,7 @@
             </div>
             <div class="book-body">
               <h3>Testnet</h3>
-              <p>Eighteen months after Zero Trust, MPFORCE faces a hidden backdoor during a high-stakes Solana integration.</p>
+              <p>Eighteen months later, the team is overseeing the largest RWA blockchain integration project when things take an unexpected, dangerous turn.</p>
               <span class="btn btn-outline">COMING SOON</span>
             </div>
           </article>
@@ -320,7 +351,7 @@
             </div>
             <div class="book-body">
               <h3>Waves</h3>
-              <p>From the United States to Shenzhen, Paris, Italy, and Spain, hidden networks and Neurobridge collide with MPFORCE.</p>
+              <p>A high-stakes techno-thriller where massive WAVES bring an unstoppable storm across continents.</p>
               <span class="btn btn-outline">COMING SOON</span>
             </div>
           </article>
@@ -339,13 +370,13 @@
           <button type="button" class="police-folder" data-tab="CASE // 01-AS" data-id="adam" aria-expanded="false" aria-controls="dossierViewer">
             <span class="folder-stamp">DECLASSIFIED</span><h3>Adam Sands</h3>
             <div class="folder-role">Founder &amp; Lead Investigator</div>
-            <div class="folder-meta">Born: 24.05.1981 &bull; Army (2001–2016) &bull; MPFORCE (2019–)</div>
+            <div class="folder-meta">Born: 24.05.1981, Sacramento &bull; Army (2001–2016) &bull; MPFORCE (2019–)</div>
             <div class="folder-open-hint">[OPEN FOLDER &amp; TIMELINE &rarr;]</div>
           </button>
           <button type="button" class="police-folder" data-tab="CASE // 02-MC" data-id="mona" aria-expanded="false" aria-controls="dossierViewer">
             <span class="folder-stamp">DECLASSIFIED</span><h3>Mona Cornell</h3>
             <div class="folder-role">IT Specialist, Coder &amp; Hacker</div>
-            <div class="folder-meta">Born: 16.09.1994, Brooklyn &bull; Data Intelligence &bull; San Francisco</div>
+            <div class="folder-meta">Born: 16.09.1994, Brooklyn &bull; Data Intelligence &bull; Sacramento</div>
             <div class="folder-open-hint">[OPEN FOLDER &amp; TIMELINE &rarr;]</div>
           </button>
           <button type="button" class="police-folder" data-tab="CASE // 03-KB" data-id="kris" aria-expanded="false" aria-controls="dossierViewer">
@@ -461,7 +492,16 @@
     </section>
   </main>
 
-  <footer><div class="container"><p>&copy; 2026 <span>ARLO THORNE</span> &nbsp;|&nbsp; ALL FILES DECLASSIFIED &nbsp;|&nbsp; CITIZEN OF EARTH</p></div></footer>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 <span>ARLO THORNE</span> &nbsp;|&nbsp; ALL FILES DECLASSIFIED &nbsp;|&nbsp; CITIZEN OF EARTH</p>
+      <div class="footer-socials">
+        <a href="https://x.com/ArloThorneWrite" target="_blank" rel="noopener noreferrer">X (@ArloThorneWrite)</a>
+        <span>&bull;</span>
+        <a href="https://www.instagram.com/arlo_thorne/" target="_blank" rel="noopener noreferrer">INSTAGRAM (@arlo_thorne)</a>
+      </div>
+    </div>
+  </footer>
 
   <script>
     const canvas = document.getElementById('matrixCanvas');
@@ -506,10 +546,47 @@
     document.querySelectorAll('[data-shop-notify]').forEach(b => b.addEventListener('click', () => showNotice('shopNotice', `Alert queued for "${b.dataset.shopNotify}".`)));
 
     const dossiers = {
-      adam: { title: "CASE // 01-AS — ADAM SANDS", timeline: [{ year: "24.05.1981", text: "Born." }, { year: "2016", text: "Leaves military service after Qatar." }, { year: "2019 – PRESENT", text: "Founds MPFORCE." }], traits: ["Lead Investigator", "Core pillar of Zero Trust, Testnet, and Waves."] },
-      mona: { title: "CASE // 02-MC — MONA CORNELL", timeline: [{ year: "16.09.1994", text: "Born in Brooklyn." }, { year: "SAN FRANCISCO", text: "Freelancer in gaming and VFX." }], traits: ["Forensic digital strategist", "Reads beneath server logs and accounts."] },
-      kris: { title: "CASE // 03-KB — KRIS BARROW", timeline: [{ year: "12.03.1980", text: "Born in Austin, TX." }, { year: "CHICAGO", text: "Protects Arthur Collins and joins MPFORCE." }], traits: ["Field operative & protection", "Loyal to Adam and Mona."] }
+      adam: {
+        title: "CASE // 01-AS — ADAM SANDS",
+        timeline: [
+          { year: "24.05.1981", text: "Born in Sacramento; secretly trained jiu-jitsu as a youth and became a regional champion until his mother made him stop." },
+          { year: "2001 – 2016", text: "Served in the Army/MP; uncovered Colonel Ronald’s exploitation and Qatar money-laundering trail before leaving service." },
+          { year: "2019 – PRESENT", text: "Founds MPFORCE with Mona Cornell and Kris Barrow; quietly protects his family (Kim and Sean)." }
+        ],
+        traits: [
+          "Founder & Lead Investigator",
+          "Skeptical, calm under pressure, shaped by the mat",
+          "Core pillar of Zero Trust (2024), Testnet, and Waves."
+        ]
+      },
+      mona: {
+        title: "CASE // 02-MC — MONA CORNELL",
+        timeline: [
+          { year: "16.09.1994", text: "Born in Brooklyn; raised by grandparents. Won a high school chess tournament in 7th grade, unrecognized due to age category." },
+          { year: "DATA INTELLIGENCE", text: "Self-taught coder and hacker after her grandfather’s sacrifice; met Adam Sands in Military Police Data Intelligence." },
+          { year: "SAN FRANCISCO & SACRAMENTO", text: "Freelanced in gaming/VFX around San Francisco before joining MPFORCE in Sacramento." }
+        ],
+        traits: [
+          "IT Specialist, Coder & Hacker",
+          "Spots anomalies beneath logs, code, and ledgers",
+          "Core technical force across the trilogy."
+        ]
+      },
+      kris: {
+        title: "CASE // 03-KB — KRIS BARROW",
+        timeline: [
+          { year: "12.03.1980", text: "Born in Austin, TX; survived a crash at age 3 and grew up across orphanages and foster homes." },
+          { year: "AGE 17 & ARMY", text: "Chose military service over prison; his platoon rescued Adam’s MP team during a night-check ambush." },
+          { year: "CHICAGO & MPFORCE", text: "Rebuilt his life after Adam’s VIP lifeline and Arthur Collins; joined MPFORCE as family." }
+        ],
+        traits: [
+          "Field Operative & Protection",
+          "Emotional giant to loved ones; ruthless adversary to enemies",
+          "Sees Adam Sands and Mona Cornell as true family."
+        ]
+      }
     };
+
     function openDossier(id) {
       const data = dossiers[id]; if (!data) return;
       document.querySelectorAll('.police-folder').forEach(el => { const active = el.dataset.id === id; el.classList.toggle('active', active); el.setAttribute('aria-expanded', String(active)); });
